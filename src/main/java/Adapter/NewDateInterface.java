@@ -1,4 +1,3 @@
 package Adapter;
 
-public interface NewDateInte {
-}
+public interface NewDateInterface { }

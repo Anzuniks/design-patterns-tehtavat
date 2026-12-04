@@ -1,4 +1,3 @@
 package Adapter;
 
-public class CalendarToNewDateAdapteri {
-}
+public class CalendarToNewDateAdapter { }
